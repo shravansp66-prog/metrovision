@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.streamlit/secrets.toml
+RESULTS/*.sqlite3
+VIDEOS/*
+yolov8m.pt

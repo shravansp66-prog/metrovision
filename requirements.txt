@@ -1,0 +1,6 @@
+numpy
+opencv-python
+streamlit
+ultralytics
+pandas
+psycopg[binary]>=3.2,<4
